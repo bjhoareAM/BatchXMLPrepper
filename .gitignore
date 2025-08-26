@@ -1,0 +1,23 @@
+# Virtual env + IDE
+.venv/
+.idea/
+
+# Local config
+config.json
+
+# Data files
+*.csv
+*.xlsx
+*.xlsm
+*.tsv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs / misc
+*.log
+.DS_Store
+Thumbs.db

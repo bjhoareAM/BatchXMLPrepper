@@ -1,0 +1,5 @@
+{
+  "in_path": "C:/path/to/input.xlsx",
+  "in_sheet": "Data",
+  "out_path": "C:/path/to/output.xlsx"
+}
